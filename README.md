@@ -1,16 +1,13 @@
-## Hi there 👋
+Final-year computer science student at the University of Queensland,
+dual degree with Universitas Indonesia. Interested in applied
+econometrics and empirical work on financial data.
 
-<!--
-**neaurellia/neaurellia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[nova-nutrient-fingerprint](https://github.com/neaurellia/nova-nutrient-fingerprint.git)** — Can food processing level be
+predicted from nutrient composition? Clustering and Random Forest on
+the Australian Food Composition Database. Short answer: mostly no, and
+the reason why is the interesting part.
 
-Here are some ideas to get you started:
+**[capm-consumer-durables](https://github.com/neaurellia/capm-consumer-durables.git)** — Testing CAPM and Fama-French factor
+models with OLS and robust standard errors, in R.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Brisbane, Australia · [LinkedIn](https://www.linkedin.com/in/neaurellia)
